@@ -1,6 +1,6 @@
 # Entry-level software engineer jobs in New York City
 
-**55 open jobs** · Updated December 16, 2026 · [All lists](../README.md)
+**55 open jobs** · Updated December 17, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near New York City.
 
