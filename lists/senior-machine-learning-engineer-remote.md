@@ -1,6 +1,6 @@
 # Remote senior machine learning engineer jobs in the US
 
-**218 open jobs** · Updated December 19, 2026 · [All lists](../README.md)
+**218 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
 
 The title says senior; remote in the US.
 

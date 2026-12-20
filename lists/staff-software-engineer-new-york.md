@@ -1,6 +1,6 @@
 # Staff+ software engineer jobs in New York City
 
-**410 open jobs** · Updated December 19, 2026 · [All lists](../README.md)
+**410 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near New York City.
 

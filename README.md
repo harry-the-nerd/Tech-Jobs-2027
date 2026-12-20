@@ -1,6 +1,6 @@
 # Tech Jobs 2027: Software Engineer and Machine Learning
 
-Open jobs in the US and Canada, from entry level to staff, taken straight from company career pages and **updated every day**. Last update: December 19, 2026.
+Open jobs in the US and Canada, from entry level to staff, taken straight from company career pages and **updated every day**. Last update: December 20, 2026.
 
 Click a title for the full posting, with what it says about pay, experience and visa sponsorship. **Apply** goes to the employer's own site. Run by [OfferHunt](https://www.offerhunt.ai/?utm_source=github&utm_medium=readme&utm_campaign=job-lists), which matches open jobs to your resume for free.
 
@@ -14,16 +14,16 @@ Click a title for the full posting, with what it says about pay, experience and 
 | Entry level | [New York City](lists/entry-level-software-engineer-new-york.md) | 53 |
 | Entry level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/entry-level-software-engineer-tech-hubs.md) | 93 |
 | Entry level | [Remote US](lists/entry-level-software-engineer-remote.md) | 45 |
-| Senior | [Bay Area](lists/senior-software-engineer-bay-area.md) | 1,338 |
+| Senior | [Bay Area](lists/senior-software-engineer-bay-area.md) | 1,335 |
 | Senior | [New York City](lists/senior-software-engineer-new-york.md) | 627 |
-| Senior | [Seattle](lists/senior-software-engineer-seattle.md) | 384 |
-| Senior | [Other tech hubs (Los Angeles, Boston and Austin)](lists/senior-software-engineer-tech-hubs.md) | 722 |
-| Senior | [Remote US](lists/senior-software-engineer-remote.md) | 1,054 |
-| Staff+ | [Bay Area](lists/staff-software-engineer-bay-area.md) | 1,019 |
+| Senior | [Seattle](lists/senior-software-engineer-seattle.md) | 381 |
+| Senior | [Other tech hubs (Los Angeles, Boston and Austin)](lists/senior-software-engineer-tech-hubs.md) | 721 |
+| Senior | [Remote US](lists/senior-software-engineer-remote.md) | 1,052 |
+| Staff+ | [Bay Area](lists/staff-software-engineer-bay-area.md) | 1,018 |
 | Staff+ | [New York City](lists/staff-software-engineer-new-york.md) | 410 |
 | Staff+ | [Seattle](lists/staff-software-engineer-seattle.md) | 287 |
-| Staff+ | [Other tech hubs (Los Angeles, Boston and Austin)](lists/staff-software-engineer-tech-hubs.md) | 373 |
-| Staff+ | [Remote US](lists/staff-software-engineer-remote.md) | 581 |
+| Staff+ | [Other tech hubs (Los Angeles, Boston and Austin)](lists/staff-software-engineer-tech-hubs.md) | 374 |
+| Staff+ | [Remote US](lists/staff-software-engineer-remote.md) | 584 |
 
 ### Machine learning engineer
 
@@ -32,11 +32,11 @@ Click a title for the full posting, with what it says about pay, experience and 
 | Entry level | [US & Canada](lists/entry-level-machine-learning-engineer.md) | 93 |
 | Senior | [Bay Area](lists/senior-machine-learning-engineer-bay-area.md) | 266 |
 | Senior | [New York City](lists/senior-machine-learning-engineer-new-york.md) | 92 |
-| Senior | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/senior-machine-learning-engineer-tech-hubs.md) | 152 |
+| Senior | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/senior-machine-learning-engineer-tech-hubs.md) | 153 |
 | Senior | [Remote US](lists/senior-machine-learning-engineer-remote.md) | 218 |
 | Staff+ | [Bay Area](lists/staff-machine-learning-engineer-bay-area.md) | 282 |
 | Staff+ | [New York City](lists/staff-machine-learning-engineer-new-york.md) | 88 |
-| Staff+ | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/staff-machine-learning-engineer-tech-hubs.md) | 129 |
+| Staff+ | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/staff-machine-learning-engineer-tech-hubs.md) | 128 |
 | Staff+ | [Remote US](lists/staff-machine-learning-engineer-remote.md) | 146 |
 
 ## Entry-level software engineer jobs in the Bay Area
@@ -216,7 +216,7 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **Northrop Grumman Corporation** | [Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_s3M8C1eu0O2ulyteuBWrXjfxDWX7n2PA3QyNmQ0_n62MvwQAsTecllQBIcQ6EIgvx75EHlKbi2g-MISy?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Manhattan Beach, CA |  | Dec 18 | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264670) |
+| **Northrop Grumman Corporation** | [Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_Kbgk8VVAinbjSKLe_v6VPeENIIV03mkpbspFi1PTL0F__SnBHx4UMLzg0PolO4PmZmz9KzbtKRTYN2Zu?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Manhattan Beach, CA |  | Dec 18 | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
 | **Lazarus** | [Forward Deployed Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_DWrOk4o6HU1VBBNs3g4K3bB-en7PTC0e2PUtMTSbtf7hh43MtIxYOwckHhJpKqmm5kCM6wHp4Zt-XtvN?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Boston, MA | &#36;100k–&#36;125k | Dec 14 | [Apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_n_HUR-sFIWBK0c5ZUdprjIJS0187iPJqNW6QoW16saieN9ITv_uueOwRb2faTqcjybi8ECp821KPUP1t?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA | &#36;125k–&#36;160k | Dec 11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
 | **SpaceX** | [Software Engineer, C++ - Top Secret Clearance](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_OtU2dI3rBnpFg5DEmUmVXV6RmTIMhrAuV1-KioGcS0y5DdRrgGTVoH0x_AiuXJUUppgYmZj8HZjwho7G?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA | &#36;125k–&#36;160k | Dec 10 | [Apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) |
