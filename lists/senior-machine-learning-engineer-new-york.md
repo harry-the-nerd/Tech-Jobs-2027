@@ -1,6 +1,6 @@
 # Senior machine learning engineer jobs in New York City
 
-**92 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
+**92 open jobs** · Updated December 21, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near New York City.
 

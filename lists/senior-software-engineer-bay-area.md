@@ -1,11 +1,12 @@
 # Senior software engineer jobs in the Bay Area
 
-**1,335 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
+**1,328 open jobs** · Updated December 21, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **NVIDIA** | [Senior Software Engineer - Networking](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_BIQal6E-EGFwwdge1QL3igawfS_uvzPcPMCDFBKUFm1jUdYIjq_Ntcw1R3gLXKRlLt1In0UWksNAFw-Q?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Santa Clara, CA |  | Dec 21 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Software-Engineer---Networking_JR2032050) |
 | **Microsoft** | [Senior Azure Advanced Cloud Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_r8YpUfR4kjWhyRqdF1y7n7pxbFpAfalcC02CMKGILSetYr_ROzFzm9RCiPp6mdHKGCzwmmBE_l4shajQ?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Mountain View, CA · Redmond, WA +4 (hybrid) | &#36;120k–&#36;235k | Dec 18 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557027529) |
 | **Atom Computing** | [Senior Quantum Error Correction Software Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_RQHGnfbkHQcbFeZn99m1z_HtzBLwa2r1lx3IqheKkZxVIBnSLX2nm17aGmUGJhpVfi26qDFaJFuOuxZM?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Berkeley, CA · Boulder, CO | &#36;185k–&#36;210k | Dec 18 | [Apply](https://jobs.lever.co/atomcomputing/1c0aa2f3-b6f2-469c-a880-114bc69349d0) |
 | **Veeam Software** | [Senior Platform Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_UKLJzeAbIKlB0-SPVL7YimuTAGZuBQ5rKdN1PyCvs6qGOeuD05NrXBakj3qt1AzfO5BQ6BawNnIkMJET?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Jose, CA | &#36;235k–&#36;436k | Dec 18 | [Apply](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4888443101) |
@@ -105,6 +106,5 @@ The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 | **Pariveda** | [Senior Software Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_xvCIX9opzalMxnugdREIDAeEdnRbszjHpwEiyvDJcw2TPyCFRJcw5dmyx79zAHyMhuzqmApD9okRjvBk?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA (hybrid) | &#36;124k–&#36;136k | Dec 10 | [Apply](https://jobs.ashbyhq.com/pariveda/a6900d11-a390-4a21-a2bb-9b2945706872) |
 | **Ripple** | [Senior Software Engineer - Trust Platform](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_U5KCjUwKcIAon7NRKmrjWYni_T5M3MiHt4vS_P6MrBNMpfEp8nge0W6jta5N67CNIom_-B1ME-XiKEXd?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;176k–&#36;220k | Dec 10 | [Apply](https://ripple.com/careers/all-jobs/job/8474326?gh_jid=8474326) |
 | **Hayden AI** | [Senior Embedded Software Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_nHO4Azxo6eKWDtbafJQ3qfHv8J7Ekx5OL8wf89MtXeCz5GCCnCPHNZa-sy1uaRqZ9DvO51ko_qpjO_lW?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA (hybrid) | &#36;221k–&#36;230k | Dec 10 | [Apply](https://jobs.ashbyhq.com/haydenai/56cc3fda-f63d-45ec-994b-31217ed62a9c) |
-| **Epia Neuro** | [Senior Software Engineer, Patient &amp; Clinician Mobile Applications](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_Koa4wNHM9AHindYMBp1gaqE6yTZiU4Rvhti9vFtrR0w_qU9Whwk4Vw0aIDgtu1IYzD3xQcyK5can8yVG?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Alameda, CA (hybrid) | &#36;160k–&#36;195k | Dec 10 | [Apply](https://jobs.ashbyhq.com/epianeuro/c57b9235-0db7-4578-86fe-d31f24172915) |
 
-These are the newest 100 of 1,335 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 1,328 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

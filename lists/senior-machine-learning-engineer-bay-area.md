@@ -1,6 +1,6 @@
 # Senior machine learning engineer jobs in the Bay Area
 
-**266 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
+**266 open jobs** · Updated December 21, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 

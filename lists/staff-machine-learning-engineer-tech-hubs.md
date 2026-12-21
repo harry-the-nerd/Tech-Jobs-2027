@@ -1,6 +1,6 @@
 # Staff+ machine learning engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**128 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
+**127 open jobs** · Updated December 21, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; on-site or hybrid in or near S
 | **Flagship Pioneering, Inc.** | [Principal Scientist, Machine Learning](https://www.offerhunt.ai/job-lists/staff-machine-learning-engineer-tech-hubs/pick_hnH_jjEL1zlK6HlB0F_g2VSYHuc6GMXeeulmcgp5RXbbOesuqw4AaYaohdeTgnGxWwiucJs4yGrOC0eF?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Cambridge, MA | &#36;208k–&#36;286k | Aug 5 | [Apply](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8684372002?gh_jid=8684372002) |
 | **BlackLine** | [Staff II Software Engineer AI/ML Ops](https://www.offerhunt.ai/job-lists/staff-machine-learning-engineer-tech-hubs/pick_hKf1CqG4A_u8g3v8te9wuHVFqk_UK_kq4yZlOZotWbktTlIWYru3rS2XhS01m2ra8nTAnS9o062mg5-h?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Los Angeles, CA · Pleasanton, CA +1 (hybrid) | &#36;245k–&#36;307k | Jul 20 | [Apply](https://blackline.wd108.myworkdayjobs.com/en-US/blacklinecareers/job/Pleasanton/Staff-II-Software-Engineer-AI-ML-Ops_000667) |
 
-These are the newest 100 of 128 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 127 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

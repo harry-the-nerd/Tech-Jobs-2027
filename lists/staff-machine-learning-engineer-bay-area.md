@@ -1,6 +1,6 @@
 # Staff+ machine learning engineer jobs in the Bay Area
 
-**282 open jobs** · Updated December 20, 2026 · [All lists](../README.md)
+**281 open jobs** · Updated December 21, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near the San Francisco Bay Area.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; on-site or hybrid in or near t
 | **Analog Devices** | [Senior Principal AI/ML Engineer, Deep Agentic Reasoning Engineer (Lorenz Labs)](https://www.offerhunt.ai/job-lists/staff-machine-learning-engineer-bay-area/pick_76fSDRgAhx23l7wq0pBbj4a0mk-Ns9-WREf-U-9R-VO3rqxEqs5hYXu72IYOTnYhiJYQXtZL32UcoV8t?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Jose, CA · Wilmington, MA | &#36;260k–&#36;358k | Oct 29 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-CA-San-Jose-Rio-Robles/Senior-Principal-AI-ML-Engineer--Deep-Agentic-Reasoning-Engineer--Lorenz--Labs-_R265564) |
 | **Analog Devices** | [Staff AI/ML Engineer, Time-Series &amp; Sensor Reasoning Models (Lorenz Labs)](https://www.offerhunt.ai/job-lists/staff-machine-learning-engineer-bay-area/pick_uBzx1ETLhre3sS7_N-7PIGo4cZLEyAtr09QTpwgreOEjM37uqQznaHqpdKz9CmfxGpl9vt4mAfew6DDo?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Jose, CA · Wilmington, MA | &#36;198k–&#36;272k | Oct 29 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/en-US/external/job/US-CA-San-Jose-Rio-Robles/Staff-AI-ML-Engineer--Time-Series---Sensor-Reasoning-Models--Lorenz-Labs-_R265558) |
 
-These are the newest 100 of 282 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 281 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
