@@ -14,6 +14,11 @@ Click a title for the full posting, with what it says about pay, experience and 
 | Entry level | [New York City](lists/entry-level-software-engineer-new-york.md) | 51 |
 | Entry level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/entry-level-software-engineer-tech-hubs.md) | 92 |
 | Entry level | [Remote US](lists/entry-level-software-engineer-remote.md) | 43 |
+| Mid level | [Bay Area](lists/mid-level-software-engineer-bay-area.md) | 547 |
+| Mid level | [New York City](lists/mid-level-software-engineer-new-york.md) | 288 |
+| Mid level | [Seattle](lists/mid-level-software-engineer-seattle.md) | 175 |
+| Mid level | [Other tech hubs (Los Angeles, Boston and Austin)](lists/mid-level-software-engineer-tech-hubs.md) | 307 |
+| Mid level | [Remote US](lists/mid-level-software-engineer-remote.md) | 250 |
 | Senior | [Bay Area](lists/senior-software-engineer-bay-area.md) | 1,330 |
 | Senior | [New York City](lists/senior-software-engineer-new-york.md) | 616 |
 | Senior | [Seattle](lists/senior-software-engineer-seattle.md) | 374 |
@@ -30,6 +35,10 @@ Click a title for the full posting, with what it says about pay, experience and 
 | Level | Location | Open jobs |
 | --- | --- | ---: |
 | Entry level | [US & Canada](lists/entry-level-machine-learning-engineer.md) | 89 |
+| Mid level | [Bay Area](lists/mid-level-machine-learning-engineer-bay-area.md) | 136 |
+| Mid level | [New York City](lists/mid-level-machine-learning-engineer-new-york.md) | 71 |
+| Mid level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/mid-level-machine-learning-engineer-tech-hubs.md) | 62 |
+| Mid level | [Remote US](lists/mid-level-machine-learning-engineer-remote.md) | 68 |
 | Senior | [Bay Area](lists/senior-machine-learning-engineer-bay-area.md) | 263 |
 | Senior | [New York City](lists/senior-machine-learning-engineer-new-york.md) | 94 |
 | Senior | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/senior-machine-learning-engineer-tech-hubs.md) | 149 |
