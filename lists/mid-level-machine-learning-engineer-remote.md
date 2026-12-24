@@ -1,11 +1,12 @@
 # Remote mid-level machine learning engineer jobs in the US
 
-**68 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**69 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; remote in the US.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Innovative Solutions** | [Cloud Engineer- Machine Learning](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_BdmPbJyhGdb7BiQGL8P_NOSjrAsa5RudyWgx2wFrpo42ndpz9F9B6pbDNH4xkzsqRDJI_nKUFxQw1dKN?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;140k–&#36;150k | Dec 22 | [Apply](https://jobs.lever.co/innovativesol-2/c09f9483-be39-4a99-92b3-7a1d44256e8c) |
 | **Neural Earth** | [AI/ML Engineer II](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_0lO2rarxD9gqgtHSfaTMhthOU72s5gbpNIDhooxKJQgm1vKuZ5s0ZwARP23ecihVDvbLGm1rdE5D0b6Q?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;145k–&#36;160k | Dec 19 | [Apply](https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256) |
 | **Microsoft** | [Software Engineering II - AI Compiler Engineer](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_0STVOhAVLaWNOeEwcyi70v5tQot0VVwGZRppdHG6C5qihS0yfqrCE0BNph62yMHpGOxtaJiWw049p_5L?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;102k–&#36;202k | Dec 17 | [Apply](https://apply.careers.microsoft.com/careers/job/1970393556962281) |
 | **NICE** | [AI Interactions Engineer, CX](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_sAgo4deyG48KD4Ei_J5Jc_e36d5bAbZHPAFWCA9q99AqJhF2AtcJOCVaF4CxuKF4coulKp9448SZyzHy?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;102k–&#36;125k | Dec 17 | [Apply](https://boards.eu.greenhouse.io/nice/jobs/5082190101?gh_jid=5082190101) |

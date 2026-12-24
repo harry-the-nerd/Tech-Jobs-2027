@@ -1,11 +1,12 @@
 # Entry-level software engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**92 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**93 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Frost Bank** | [Software Engineer I - Financial Crimes](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_O9POd1xLNfMhzegz1jh0kzLRsVacqRfxBBn9l_MvM86-ymLVPeu_a1cRIStXo9GAyrROesWgASRfYLJh?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Austin, TX · San Antonio, TX +3 |  | Dec 23 | [Apply](https://frostbank.wd5.myworkdayjobs.com/en-US/external/job/San-Antonio-TX---One-Frost/Software-Engineer-I---Financial-Crimes_R262568) |
 | **Northrop Grumman Corporation** | [Associate Software Engineer/Software Engineer - Manhattan Beach CA (AHT)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_Kbgk8VVAinbjSKLe_v6VPeENIIV03mkpbspFi1PTL0F__SnBHx4UMLzg0PolO4PmZmz9KzbtKRTYN2Zu?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Manhattan Beach, CA |  | Dec 18 | [Apply](https://ngc.wd1.myworkdayjobs.com/en-US/northrop_grumman_external_site/job/United-States-California-Manhattan-Beach/Associate-Software-Engineer-Software-Engineer---Manhattan-Beach-CA--AHT-_R10264666) |
 | **Lazarus** | [Forward Deployed Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_DWrOk4o6HU1VBBNs3g4K3bB-en7PTC0e2PUtMTSbtf7hh43MtIxYOwckHhJpKqmm5kCM6wHp4Zt-XtvN?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Boston, MA | &#36;100k–&#36;125k | Dec 14 | [Apply](https://job-boards.greenhouse.io/lazarusenterprises/jobs/5325992007) |
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_n_HUR-sFIWBK0c5ZUdprjIJS0187iPJqNW6QoW16saieN9ITv_uueOwRb2faTqcjybi8ECp821KPUP1t?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA | &#36;125k–&#36;160k | Dec 11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |

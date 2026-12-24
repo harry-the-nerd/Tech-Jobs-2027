@@ -1,11 +1,12 @@
 # Senior machine learning engineer jobs in the Bay Area
 
-**263 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**265 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **OpenArt AI** | [Senior AI Software Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_ITRxqUfA0nV_Mp_G9POZRHyubsg1Nb-R9zNKyeMQmnLPhbnkqMWtmzeK_sNKkC2igBsxujsolbo-T6kR?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Carlos, CA (hybrid) | &#36;180k–&#36;230k | Dec 23 | [Apply](https://jobs.ashbyhq.com/openart/9cde7b66-33c8-4017-be8f-8ce837164e95) |
 | **GM of Canada Company** | [Senior ML Infrastructure Engineer - Embodied AI](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_lQhYFbzQCxr-s4OPDEgQOcH_f5aKSZurMy5LOTbPppvwoT3nMzcS3MwqolxssDlORwnUyiRINIxlZGyn?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Dec 23 | [Apply](https://generalmotors.wd5.myworkdayjobs.com/en-US/careers_gm/job/Sunnyvale-California-United-States-of-America/Senior-ML-Infrastructure-Engineer---Embodied-AI_JR-202626057-1) |
 | **Kodiak** | [Senior AI Infrastructure Engineer - Model Training](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_UMLsvTTF2bZOzF_qjZ4Roc0uIemqHuFTtCeDSbdqfA4SGQ_DmAD75dflF70ikkUcX7uFJwdGox7Twnkk?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Mountain View, CA | &#36;190k–&#36;260k | Dec 22 | [Apply](https://job-boards.greenhouse.io/kodiak/jobs/4555619009) |
 | **Nuro** | [Senior Machine Learning Engineer, Unusual Scenes](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_tA1WMLedhArc7yTjzHmciyHui_5hIUWEnL_-mLTQ-HcL9Ft2XhxzChmmLVLZ4tpefUU8a3mdog1VIk6_?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Mountain View, CA | &#36;194k | Dec 22 | [Apply](https://nuro.ai/careersitem?gh_jid=8357717) |
@@ -105,6 +106,5 @@ The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 | **Arlo** | [Senior Developer - AI Developer Tools](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_KeU0n-X1ktgXC0GxhTT7y-ZCahbiQSCFpoS7eX45ofVIJAPyQsbmN6uJhSbAIbhMezzKXO0sFSOpqiuP?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Milpitas, CA | &#36;160k–&#36;190k | Nov 2 | [Apply](https://arlo.wd12.myworkdayjobs.com/en-US/external_careers/job/Milpitas-CA/Senior-Developer---AI-Developer-Tools_JR100432) |
 | **Rhoda AI** | [Senior Inference Optimization ML Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_XsavjZAPTkzmQlKWDVv7c4U_e997CiH1g7ta0nqtCR2GZGcZwLgKeVFgt1ptd7JTljqauhw2lUJH5MLO?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Nov 1 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/d8be2d9b-bd2c-413d-92e8-75cf8112630f) |
 | **Moloco** | [Senior Applied Scientist, Product](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick__RZzH3XM0xVu09rqEgJ3UL6eilBMFZkBpTZkvpdtqAOe7FctUEBrqDevdtuSwHDDsQtglc0lvxz0kkNK?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Menlo Park, CA · Seattle, WA | &#36;160k–&#36;235k | Oct 30 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8080231003) |
-| **Cerebras Systems** | [Senior Software Engineer, ML API – AI Inference](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_NT4yCnAWspcZn7V1KxROnyxCuA-bkuoVsjpWVHhTuZnxb34CuMfS9ExF_qSq-9gITer9kEZO0r1H4hGA?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA · Toronto, ON (hybrid) | &#36;187k–&#36;237k | Oct 27 | [Apply](https://jobs.ashbyhq.com/cerebras/e391dd3c-5908-4533-93f3-fe471187dfa9) |
 
-These are the newest 100 of 263 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 265 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

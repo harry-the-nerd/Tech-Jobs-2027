@@ -1,11 +1,12 @@
 # Senior machine learning engineer jobs in New York City
 
-**94 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**95 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near New York City.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Vega** | [Senior Machine Learning Scientist](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-new-york/pick_J4bth1LETF_tNyz4NocpWqW_0BrBom-SM9WlfqKh9oHN2g10yIcjz_VhALwP1fXk8XVJc04cmKaEnQoK?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;173k–&#36;194k | Dec 23 | [Apply](https://jobs.ashbyhq.com/vegatech/612212b5-9f12-490c-99d1-062925778fde) |
 | **Davis Polk** | [Senior AI Cloud Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-new-york/pick__iWNon7Z6X-BwKby4cE9NOVjZ5biWqrNZrZ3n7dn3rhIdyzIhgDiORYUtQnaKmF0wtpR6rQg89XYEFR5?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;200k–&#36;250k | Dec 21 | [Apply](https://davispolk.wd5.myworkdayjobs.com/en-US/business-professionals-services-usa/job/New-York/Senior-Cloud--SaaS-and-AI-Security-Engineer_JR10404) |
 | **Trustly** | [Senior ML Ops Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-new-york/pick_tTcaTRWn5FbCPWPv0rsKD8rrb5ifYlZmxZd-HI5xjp6T9s4MpPqHVNdl5JUbwmC-c-0WSucgRq56MWnY?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA (hybrid) | &#36;148k–&#36;222k | Dec 18 | [Apply](https://jobs.ashbyhq.com/trustly/3f10e917-d594-4b9b-9401-7d8977071f68) |
 | **Duolingo** | [Senior AI Research Engineer, Chess](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-new-york/pick_crJCW9d7WH5YoVOI9EyM1xq3GYOUNI_NtL6_Y1caDWEkXT2VfLDKvctsUTVWfiNLjs9t3E5QRJvsrXQc?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;197k–&#36;267k | Dec 18 | [Apply](https://careers.duolingo.com/jobs/8992840002?gh_jid=8992840002) |

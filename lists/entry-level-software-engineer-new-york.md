@@ -1,11 +1,12 @@
 # Entry-level software engineer jobs in New York City
 
-**51 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**52 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near New York City.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **AXON** | [Full Stack Software Engineer I, Marketplace](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_OemapqqUc6hWA0rrX13GXIemf6Eyix-HiiCO1Ou5D2qzZXgTobFP3ucSAqyzPOmZHcivi7_nIbycv1MC?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;106k–&#36;140k | Dec 23 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | **January** | [Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_TP41N_LLq8ADCNsP2QO98anwJLHCmKYCaKQyihZzDYYqcb3R92y8XMmqW4Rs1ATcqseYnYqhUhlbbJE5?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;151k–&#36;170k | Dec 22 | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) |
 | **CACI** | [Junior Software Engineer - Cybersecurity R&amp;D](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_fMTrNCxuyHW9watlrcuB-Prf4RuKgmeS0zL0QgJPum-Xu5XEyd0n7FhDyK5t1-cAfbQj3gh2fO1e2T9a?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Florham Park, NJ |  | Dec 12 | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944) |
 | **PayPal** | [Software Engineer - Android](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_yqneUUTbAcAnBCFEDmohpueSegE7qjukbYjadMV0wEuG7fR02URy4FCY_s_9D0LFPbvlUV341SU54bzI?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Jose, CA | &#36;117k–&#36;173k | Dec 10 | [Apply](https://paypal.eightfold.ai/careers/job/274923558935) |

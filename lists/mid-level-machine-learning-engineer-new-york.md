@@ -1,6 +1,6 @@
 # Mid-level machine learning engineer jobs in New York City
 
-**71 open jobs** · Updated December 23, 2026 · [All lists](../README.md)
+**71 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; on-site or hybrid in or near New York City.
 
