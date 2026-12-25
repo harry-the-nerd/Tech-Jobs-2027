@@ -1,6 +1,6 @@
 # Staff+ machine learning engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**127 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**127 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 

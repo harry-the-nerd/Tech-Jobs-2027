@@ -1,6 +1,6 @@
 # Tech Jobs 2027: Software Engineer and Machine Learning
 
-Open jobs in the US and Canada, from entry level to staff, taken straight from company career pages and **updated every day**. Last update: December 24, 2026.
+Open jobs in the US and Canada, from entry level to staff, taken straight from company career pages and **updated every day**. Last update: December 25, 2026.
 
 Click a title for the full posting, with what it says about pay, experience and visa sponsorship. **Apply** goes to the employer's own site. Run by [OfferHunt](https://www.offerhunt.ai/?utm_source=github&utm_medium=readme&utm_campaign=job-lists), which matches open jobs to your resume for free.
 
@@ -10,43 +10,43 @@ Click a title for the full posting, with what it says about pay, experience and 
 
 | Level | Location | Open jobs |
 | --- | --- | ---: |
-| Entry level | [Bay Area](lists/entry-level-software-engineer-bay-area.md) | 128 |
-| Entry level | [New York City](lists/entry-level-software-engineer-new-york.md) | 52 |
-| Entry level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/entry-level-software-engineer-tech-hubs.md) | 93 |
+| Entry level | [Bay Area](lists/entry-level-software-engineer-bay-area.md) | 129 |
+| Entry level | [New York City](lists/entry-level-software-engineer-new-york.md) | 53 |
+| Entry level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/entry-level-software-engineer-tech-hubs.md) | 92 |
 | Entry level | [Remote US](lists/entry-level-software-engineer-remote.md) | 44 |
 | Mid level | [Bay Area](lists/mid-level-software-engineer-bay-area.md) | 543 |
-| Mid level | [New York City](lists/mid-level-software-engineer-new-york.md) | 290 |
+| Mid level | [New York City](lists/mid-level-software-engineer-new-york.md) | 296 |
 | Mid level | [Seattle](lists/mid-level-software-engineer-seattle.md) | 178 |
-| Mid level | [Other tech hubs (Los Angeles, Boston and Austin)](lists/mid-level-software-engineer-tech-hubs.md) | 309 |
-| Mid level | [Remote US](lists/mid-level-software-engineer-remote.md) | 250 |
-| Senior | [Bay Area](lists/senior-software-engineer-bay-area.md) | 1,326 |
-| Senior | [New York City](lists/senior-software-engineer-new-york.md) | 618 |
-| Senior | [Seattle](lists/senior-software-engineer-seattle.md) | 372 |
-| Senior | [Other tech hubs (Los Angeles, Boston and Austin)](lists/senior-software-engineer-tech-hubs.md) | 708 |
-| Senior | [Remote US](lists/senior-software-engineer-remote.md) | 1,022 |
-| Staff+ | [Bay Area](lists/staff-software-engineer-bay-area.md) | 993 |
-| Staff+ | [New York City](lists/staff-software-engineer-new-york.md) | 398 |
+| Mid level | [Other tech hubs (Los Angeles, Boston and Austin)](lists/mid-level-software-engineer-tech-hubs.md) | 312 |
+| Mid level | [Remote US](lists/mid-level-software-engineer-remote.md) | 243 |
+| Senior | [Bay Area](lists/senior-software-engineer-bay-area.md) | 1,321 |
+| Senior | [New York City](lists/senior-software-engineer-new-york.md) | 615 |
+| Senior | [Seattle](lists/senior-software-engineer-seattle.md) | 371 |
+| Senior | [Other tech hubs (Los Angeles, Boston and Austin)](lists/senior-software-engineer-tech-hubs.md) | 712 |
+| Senior | [Remote US](lists/senior-software-engineer-remote.md) | 1,020 |
+| Staff+ | [Bay Area](lists/staff-software-engineer-bay-area.md) | 995 |
+| Staff+ | [New York City](lists/staff-software-engineer-new-york.md) | 394 |
 | Staff+ | [Seattle](lists/staff-software-engineer-seattle.md) | 283 |
-| Staff+ | [Other tech hubs (Los Angeles, Boston and Austin)](lists/staff-software-engineer-tech-hubs.md) | 372 |
-| Staff+ | [Remote US](lists/staff-software-engineer-remote.md) | 575 |
+| Staff+ | [Other tech hubs (Los Angeles, Boston and Austin)](lists/staff-software-engineer-tech-hubs.md) | 370 |
+| Staff+ | [Remote US](lists/staff-software-engineer-remote.md) | 569 |
 
 ### Machine learning engineer
 
 | Level | Location | Open jobs |
 | --- | --- | ---: |
-| Entry level | [US & Canada](lists/entry-level-machine-learning-engineer.md) | 92 |
-| Mid level | [Bay Area](lists/mid-level-machine-learning-engineer-bay-area.md) | 138 |
-| Mid level | [New York City](lists/mid-level-machine-learning-engineer-new-york.md) | 71 |
-| Mid level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/mid-level-machine-learning-engineer-tech-hubs.md) | 62 |
-| Mid level | [Remote US](lists/mid-level-machine-learning-engineer-remote.md) | 69 |
-| Senior | [Bay Area](lists/senior-machine-learning-engineer-bay-area.md) | 265 |
-| Senior | [New York City](lists/senior-machine-learning-engineer-new-york.md) | 95 |
-| Senior | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/senior-machine-learning-engineer-tech-hubs.md) | 147 |
-| Senior | [Remote US](lists/senior-machine-learning-engineer-remote.md) | 213 |
-| Staff+ | [Bay Area](lists/staff-machine-learning-engineer-bay-area.md) | 280 |
-| Staff+ | [New York City](lists/staff-machine-learning-engineer-new-york.md) | 87 |
+| Entry level | [US & Canada](lists/entry-level-machine-learning-engineer.md) | 91 |
+| Mid level | [Bay Area](lists/mid-level-machine-learning-engineer-bay-area.md) | 133 |
+| Mid level | [New York City](lists/mid-level-machine-learning-engineer-new-york.md) | 67 |
+| Mid level | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/mid-level-machine-learning-engineer-tech-hubs.md) | 61 |
+| Mid level | [Remote US](lists/mid-level-machine-learning-engineer-remote.md) | 68 |
+| Senior | [Bay Area](lists/senior-machine-learning-engineer-bay-area.md) | 266 |
+| Senior | [New York City](lists/senior-machine-learning-engineer-new-york.md) | 94 |
+| Senior | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/senior-machine-learning-engineer-tech-hubs.md) | 148 |
+| Senior | [Remote US](lists/senior-machine-learning-engineer-remote.md) | 209 |
+| Staff+ | [Bay Area](lists/staff-machine-learning-engineer-bay-area.md) | 279 |
+| Staff+ | [New York City](lists/staff-machine-learning-engineer-new-york.md) | 86 |
 | Staff+ | [Other tech hubs (Seattle, Los Angeles, Boston and Austin)](lists/staff-machine-learning-engineer-tech-hubs.md) | 127 |
-| Staff+ | [Remote US](lists/staff-machine-learning-engineer-remote.md) | 143 |
+| Staff+ | [Remote US](lists/staff-machine-learning-engineer-remote.md) | 139 |
 
 ## Entry-level software engineer jobs in the Bay Area
 
@@ -54,6 +54,8 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Hewlett Packard Enterprise** | [Software Engineer I](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_n9z1zJsFiyD9MEVZi9Z5ZVXvFGdDGIQZBWxg8uny-IG4ETeTnfuWmPMPxcl88o1rIMCE12uQLr_zVqOW?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Dec 25 | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220543) |
+| **Hewlett Packard Enterprise** | [Software Engineer I](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_YsoC4z8libt54GT7O0qGSPcK8vjyvmsyT4QKhpDIascweE-4yVMHdKjoc-dZMFFS7OQuNfyDQTBqTUtn?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Dec 25 | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/wfmathpe/job/Sunnyvale-California-United-States-of-America/Software-Engineer-I_1220541-3) |
 | **NVIDIA** | [Software Engineer, Full Stack - New College Grad 2027](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_eqfWOxdYJdT6rky9Rk1JsmLzOi_eyNf-JR_NAve2y7nty3vS3hO4ggCyLuqUBfZnSWcgJywnHNtpg6s0?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Santa Clara, CA |  | Dec 23 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) |
 | **NVIDIA** | [System Software Engineer - New College Grad 2027](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_Zp-OvkaKoUYwgWQDjJqnvf9QSVsjwz_kR_KJt0G-8J5JfEmX4Fv9km9vjgsLuWJleY5YTyzGAUskPqWH?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Santa Clara, CA |  | Dec 23 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) |
 | **Benchling** | [Software Engineer, Data Platform](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_YSAwA9Wwv73w8fgA3foBP71eVzH5QEiZ3Z1L6oOJ2Qws2Yn_iZ37KyzgaZX0HA6Mk8R0ziNMTmgi3Xaw?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA (hybrid) | &#36;136k–&#36;166k | Dec 18 | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) |
@@ -92,7 +94,6 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 | **Vagaro** | [Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_pqu3BZZVIWacc8xwn6_9bNplbqyK786saYKkZ73nQqsUPuc18oZGHHd-kW_ngT5FrKVK_iHEHyBmNeXc?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Pleasanton, CA | &#36;103k–&#36;135k | Nov 24 | [Apply](https://vagaro.breezy.hr/p/1a62d98b9483-software-engineer) |
 | **Roblox** | [Software Engineer, Data Tooling](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_8V24qRsLzrIAfbx4ldAM8w1MMgBwZMicBKA2CIXnmF1JHvsZLtmq-QKtfFbJlrIOv_eK9gnJMOkjfnnn?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Mateo, CA | &#36;153k–&#36;201k | Nov 23 | [Apply](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) |
 | **NVIDIA** | [Software Engineer, DL Kernel Libraries - New College Grad 2027](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_7nfnNfYXBLWY10vdJR3jQOxOOIy3kKrZyTNm9mPw_k1uF7l90BP-ulx1dYdqYFpvxV8YPmzhY2-IqGBR?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Santa Clara, CA |  | Nov 22 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--DL-Kernel-Libraries---New-College-Grad-2027_JR2027337) |
-| **Redwood Credit Union** | [DevOps Engineer I](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_5JDSYnXzu98oijr6awgopmnVP6tLLIHP_QNRDv3Phu47kHeeHmMYMQCDI6VoR_-YyTJ1ENDCI4zF9l0Z?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Napa, CA | &#36;101k–&#36;118k | Nov 19 | [Apply](https://jobs.lever.co/redwoodcu/69c327df-2541-4395-b14a-2f66d3236bf4) |
 | **NetApp** | [NetApp Emerging Talent - Entry Level Software Engineer (Cloud)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_lz_mUGcOIcQXtMLLnzvOknJ4G2uDFwvV0Qr6g5EKkpuDrx-dwxrIPrjvK_k_GwsApch-vwglbhX7A6Rk?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Jose, CA · NOCAROLINA, NC |  | Nov 19 | [Apply](https://netapp.eightfold.ai/careers/job/45577128) |
 | **NetApp** | [NetApp Emerging Talent - Entry Level Software Engineer (Systems)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_YEcs23H0HyvxNhSdkjzwnARUiXoETZt2_rfRCZEg0TVDuuuwrC_GMPaa_pD61KDEM3dCWvN1XrFQd18O?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Jose, CA · NOCAROLINA, NC |  | Nov 19 | [Apply](https://netapp.eightfold.ai/careers/job/45578212) |
 | **Kira** | [Software Engineer (Entry Level)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_nmRMZpCi74yGPXFDd2yWxq9IoCtP_v26lLEE7FSOnPXHBvV6p_6ALoSpVuFl_pDQ7qrxISwmyLn1o-Rv?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA · New York, NY (hybrid) | &#36;115k–&#36;140k | Nov 18 | [Apply](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7) |
@@ -153,9 +154,8 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 | **Gradient Robotics** | [Systems Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_zzXHqKv3YCh8v0dfM3z7HWS_rDwDnmnoWr8ftImRb9wXq2c36EBBhpfPH7Z7gm8lXHh2QeJfqYh58q11?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA |  | Jul 22 | [Apply](https://jobs.ashbyhq.com/gradientrobotics/7c995dbf-5434-46e8-81b4-d845734029b6) |
 | **Kargo** | [Software Engineer, Edge](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_76T-Ad78bhX9q6K6yv0jDAlwKWHcqJBuIQufpNiRrZmdmjCNR2ov-7Bn-NWzE36xqweL_cFGM24rC_vH?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;130k–&#36;150k | Jul 21 | [Apply](https://job-boards.greenhouse.io/kargo/jobs/6120133004) |
 | **SpaceX** | [Software Engineer, Platform / Infrastructure (Starlink)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_v2gT_wGHDrgT4yI-_L9FlQnYqmBoKpX0kTor-m1DjXztBNFsbtxMwca7I3KMd5ADGQxx_6pwmZ6Zqu02?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Palo Alto, CA | &#36;135k–&#36;175k | Jul 17 | [Apply](https://boards.greenhouse.io/spacex/jobs/8632322002?gh_jid=8632322002) |
-| **Revel** | [Software Engineer - Test (Entry-Junior)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-bay-area/pick_kWBCfAgHxcQMXNXS4hRHdKsYkgjlVHTaI_ijf7S_QcjO5QpAbecUj7HYDvl4gYLgEt_mc_T4DZg6RoSt?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA · Los Angeles, CA |  | Jul 10 | [Apply](https://jobs.ashbyhq.com/revel/014c6445-bf8c-4213-ad97-faa83d129199) |
 
-These are the newest 100 of 128 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 129 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
 
 ## Entry-level software engineer jobs in New York City
 
@@ -163,6 +163,7 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **AXON** | [Full Stack Software Engineer I, Partner Portal &amp; Admin](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_SvBqdDQEJEaszoidMsqcbSeUnM4OEXt63DxIDwFeg8vCavtMH7D3SzUK0EgGCs5BYOIDyiAeDQfvD06Q?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;106k–&#36;140k | Dec 24 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
 | **AXON** | [Full Stack Software Engineer I, Marketplace](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_OemapqqUc6hWA0rrX13GXIemf6Eyix-HiiCO1Ou5D2qzZXgTobFP3ucSAqyzPOmZHcivi7_nIbycv1MC?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;106k–&#36;140k | Dec 23 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | **January** | [Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_TP41N_LLq8ADCNsP2QO98anwJLHCmKYCaKQyihZzDYYqcb3R92y8XMmqW4Rs1ATcqseYnYqhUhlbbJE5?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;151k–&#36;170k | Dec 22 | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) |
 | **CACI** | [Junior Software Engineer - Cybersecurity R&amp;D](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_fMTrNCxuyHW9watlrcuB-Prf4RuKgmeS0zL0QgJPum-Xu5XEyd0n7FhDyK5t1-cAfbQj3gh2fO1e2T9a?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Florham Park, NJ |  | Dec 12 | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/Florham-Park-NJ-US/Junior-Software-Engineer---Cybersecurity-R-D_335944) |
@@ -230,7 +231,6 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 | **SpaceX** | [New Graduate Software Engineer (Starshield)](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_n_HUR-sFIWBK0c5ZUdprjIJS0187iPJqNW6QoW16saieN9ITv_uueOwRb2faTqcjybi8ECp821KPUP1t?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA | &#36;125k–&#36;160k | Dec 11 | [Apply](https://boards.greenhouse.io/spacex/jobs/8743440002?gh_jid=8743440002) |
 | **SpaceX** | [Software Engineer, C++ - Top Secret Clearance](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_OtU2dI3rBnpFg5DEmUmVXV6RmTIMhrAuV1-KioGcS0y5DdRrgGTVoH0x_AiuXJUUppgYmZj8HZjwho7G?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA | &#36;125k–&#36;160k | Dec 10 | [Apply](https://boards.greenhouse.io/spacex/jobs/8943827002?gh_jid=8943827002) |
 | **PayPal** | [Software Engineer - Android](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_Tb8H0sRDMQ3Kystm5a0S1iGgNdQio8x9boUABTPX4akK2RG1jf3BVP3fDMn189G5iB571n7AEqAWzgqK?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Austin, TX · New York, NY | &#36;106k–&#36;157k | Dec 10 | [Apply](https://paypal.eightfold.ai/careers/job/274923558938) |
-| **Quantum Space** | [Flight Software Engineer I](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_-hMhl3ueUfPBMJJ1Y7MqPRhKM7kOUBQaVnMV7gmsGqDuv6FqzIVXnzVjZ8l5tv-fV_jHfO5dWiYXktgl?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Hawthorne, CA · Rockville, MD +1 |  | Dec 8 | [Apply](https://job-boards.greenhouse.io/quantumspacellc/jobs/4538878009) |
 | **PayPal** | [Software Engineer, Backend Python](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_zERJFvKICDQAnBNpbpLjShuyCX8WZdSrKXbTZ_92a-NabNaY4Pk7KTtnr9YoqqgXFWgyFG3nmAvK5a0j?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Austin, TX · New York, NY | &#36;106k–&#36;157k | Dec 4 | [Apply](https://paypal.eightfold.ai/careers/job/274923559018) |
 | **Relativity Space** | [Software Engineer I](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_yqFVXBQrJGJHGMCivCsk-Ru32IhURofoglhFnJ4SMjjVevdeXiZ5QOQKdSdKNyHtfzdc-zuiDUHTXpGg?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Long Beach, CA | &#36;115k–&#36;173k | Dec 3 | [Apply](https://boards.greenhouse.io/relativity/jobs/8969954002?gh_jid=8969954002) |
 | **CACI** | [Junior C# Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-tech-hubs/pick_nPZgWBP468yUTEZdCobqTncsh7zD-o5sFmgX1tm49BSihtQzzPMd8QKRnTtTpk6FBc06cwFYRTGYzQsU?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Seattle, WA · Lemoore, CA (hybrid) | &#36;58k–&#36;116k | Dec 3 | [Apply](https://caci.wd1.myworkdayjobs.com/en-US/external/job/1EW-LEMOORE-CA/Junior-C--Software-Engineer_334764) |

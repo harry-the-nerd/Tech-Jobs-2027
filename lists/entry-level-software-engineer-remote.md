@@ -1,6 +1,6 @@
 # Remote entry-level software engineer jobs in the US
 
-**44 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**44 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; remote in the US.
 

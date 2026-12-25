@@ -1,6 +1,6 @@
 # Senior software engineer jobs in the Bay Area
 
-**1,326 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**1,321 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 
@@ -107,4 +107,4 @@ The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 | **Wal-Mart** | [Senior, Software Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_WOYE4WqZBu_fQf9rbNbjy3eW08n_3ieFE-S5lu-MJkHOdB_w6BeQnKRzVOcH1i1OJ3Rx4KenAGhJQqYj?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA · Bentonville, AR | &#36;117k–&#36;234k | Dec 15 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/USA-Crossman-Service-Building-CA-SUNNYVALE-Home-Office/Senior--Software-Engineer_R-2607482) |
 | **Hewlett Packard Enterprise** | [Senior Cloud Engineer](https://www.offerhunt.ai/job-lists/senior-software-engineer-bay-area/pick_dTZuDtI_2Ib_lPNqvHHzsIoFPGID5UIVBiuvtTpr6oexfv10ySQrIRBxrJgBlRR-NUi5ExBPIzf4ur2o?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA | &#36;160k–&#36;325k | Dec 15 | [Apply](https://hpe.wd5.myworkdayjobs.com/en-US/jobsathpe/job/Sunnyvale-California-United-States-of-America/Senior-Cloud-Engineer_1218449) |
 
-These are the newest 100 of 1,326 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 1,321 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

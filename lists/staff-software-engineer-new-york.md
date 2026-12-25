@@ -1,6 +1,6 @@
 # Staff+ software engineer jobs in New York City
 
-**398 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**394 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near New York City.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; on-site or hybrid in or near N
 | **Socure** | [Staff Software Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-new-york/pick_3PPJjzCGsT6AAt_NrMZf21HFy1ePwlWxQMmzdQrwR37Iggg4f8490ayhc7v49qA1Qgh-axP23DIv5xOK?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA +1 (hybrid) | &#36;225k–&#36;280k | Nov 13 | [Apply](https://jobs.ashbyhq.com/socure/df5e69e4-e19a-495a-80d0-159528efd7a7) |
 | **Anthropic** | [Staff+ Software Engineer, Consumer](https://www.offerhunt.ai/job-lists/staff-software-engineer-new-york/pick_UVNNrqtpbbn14Du_wL9NeTkDchchz3huPhugrLjhfWlH5HfskNKtDcPAlowcHZhGUYd29xqg6ozL7NIU?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA +1 | &#36;320k–&#36;405k | Nov 13 | [Apply](https://job-boards.greenhouse.io/anthropic/jobs/5477652008) |
 
-These are the newest 100 of 398 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 394 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

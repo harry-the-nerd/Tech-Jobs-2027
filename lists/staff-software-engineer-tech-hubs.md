@@ -1,6 +1,6 @@
 # Staff+ software engineer jobs in Los Angeles, Boston and Austin
 
-**372 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**370 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near Los Angeles, Boston and Austin.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; on-site or hybrid in or near L
 | **Chorus Innovations** | [Staff Platform Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-tech-hubs/pick_WKaXxcqvjB73Ce7eWSNz5vj-upaxkr0264gyLFCRMuNaEwXgW6XeT5VLZ5GCoE6U9U0z9e5wy_RBNWak?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Long Beach, CA (hybrid) | &#36;185k–&#36;200k | Nov 18 | [Apply](https://job-boards.greenhouse.io/chorusinnovations/jobs/5298787007) |
 | **Boston Dynamics** | [Staff Full Stack Software Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-tech-hubs/pick__HSj8hBzLAoB9l_A2xIH75yyXLhsRSiIZSzWVVgkH605o6oBm9EPewD45cPMY3C5um32A0sJ75z4gycC?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Waltham, MA | &#36;130k–&#36;170k | Nov 18 | [Apply](https://bostondynamics.wd1.myworkdayjobs.com/en-US/boston_dynamics/job/Waltham-MA/Staff-Full-Stack-Software-Engineer_R2879) |
 
-These are the newest 100 of 372 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 370 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

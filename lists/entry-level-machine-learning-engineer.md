@@ -1,6 +1,6 @@
 # Entry-level machine learning engineer jobs in the US and Canada
 
-**92 open jobs** · Updated December 24, 2026 · [All lists](../README.md)
+**91 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; anywhere in the US and Canada, remote included.
 
@@ -46,7 +46,6 @@ The title says new grad, junior, associate or Engineer I, or the posting's minim
 | **Upstart** | [Applied Scientist](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_QW3A1oEL1S1NPnCt1B7d2bIiRd35sTzTj7c4mDzxPNbdUkzfDysLGJbeX597JovidghlK0Ld_t9FVUvu?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;142k–&#36;196k | Nov 11 | [Apply](https://careers.upstart.com/jobs?gh_jid=8360595) |
 | **LiteLLM** | [ML Engineer](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_JR_E-OzAAbWMhknrkbq2HFWYqrWlL2CitkehtjRy6urAbaSl8-y4bPptBxl6W4Q2XRaOCMwv2quIhytO?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;200k–&#36;250k | Nov 11 | [Apply](https://jobs.ashbyhq.com/litellm/ee96c797-fb2b-4f91-9639-6017ae73c34c) |
 | **Lila Sciences** | [ML Research Engineer, Performance Optimization](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_GgXV8ByaBqB5OhAHMscNjj0i16nQmzM8gpWMNq8FyzO2tNY9jZIMqZzr8isC8pSTGPkudpI-nIRDdM1x?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Cambridge, MA · San Francisco, CA | &#36;148k–&#36;240k | Nov 10 | [Apply](https://job-boards.greenhouse.io/lilasciences/jobs/4455701009) |
-| **AJAIA** | [Junior AI Engineer](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_WTE1oF5lC3LO4R6RE3TMySgr-lh9YbeVNRHXCeTROAUPYuMbpPa7pspMfYx5b6x_Bs072MiGtkJH07B8?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Nov 9 | [Apply](https://apply.workable.com/j/E67B131489) |
 | **Lunar Outpost** | [Full Stack AI Engineer](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_FMUDdXJVIjWeSn_XgNDY6iu9vbZggKBiYqkqbElY_nznspm7z52DsfS4BVbxvCzW7SM48H6g0NyIp7Ac?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Golden, CO |  | Nov 9 | [Apply](https://lunaroutpost.bamboohr.com/careers/408) |
 | **The Brattle Group** | [Data and AI Engineer - July 2027](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_Gvzkrcn20j37R8dtAIOv4fmo2jABLyCDWWX_p3JZCOlTb4-4toS-zMTpacmvhfZ8nYWnOXIE_9EGWYRg?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;100k–&#36;126k | Nov 6 | [Apply](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4751955005) |
 | **Thales** | [AI Engineer - Graduate](https://www.offerhunt.ai/job-lists/entry-level-machine-learning-engineer/pick_NhAzSQSQ5AaXxGh7n1XxGV-HGK9Cbq6NYfl8ApNZ2lnlguj4wjWSgHhOQMMcKIqd3sgeHY0EThfCiRIS?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Orlando, FL (hybrid) |  | Nov 6 | [Apply](https://thales.wd3.myworkdayjobs.com/en-US/careers/job/Orlando/AI-Engineer---Graduate_R0341851-1) |
