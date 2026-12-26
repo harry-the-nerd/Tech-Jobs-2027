@@ -1,6 +1,6 @@
 # Senior machine learning engineer jobs in the Bay Area
 
-**266 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
+**265 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 
@@ -107,4 +107,4 @@ The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 | **Arlo** | [Senior Developer - AI Developer Tools](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_KeU0n-X1ktgXC0GxhTT7y-ZCahbiQSCFpoS7eX45ofVIJAPyQsbmN6uJhSbAIbhMezzKXO0sFSOpqiuP?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Milpitas, CA | &#36;160k–&#36;190k | Nov 2 | [Apply](https://arlo.wd12.myworkdayjobs.com/en-US/external_careers/job/Milpitas-CA/Senior-Developer---AI-Developer-Tools_JR100432) |
 | **Rhoda AI** | [Senior Inference Optimization ML Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_XsavjZAPTkzmQlKWDVv7c4U_e997CiH1g7ta0nqtCR2GZGcZwLgKeVFgt1ptd7JTljqauhw2lUJH5MLO?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Nov 1 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/d8be2d9b-bd2c-413d-92e8-75cf8112630f) |
 
-These are the newest 100 of 266 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 265 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

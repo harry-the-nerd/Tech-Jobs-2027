@@ -1,6 +1,6 @@
 # Staff+ machine learning engineer jobs in New York City
 
-**86 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
+**86 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near New York City.
 

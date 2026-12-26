@@ -1,6 +1,6 @@
 # Mid-level software engineer jobs in New York City
 
-**296 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
+**293 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; on-site or hybrid in or near New York City.
 
@@ -107,4 +107,4 @@ The title says mid-level, intermediate or Engineer II, or it names no level and 
 | **DV Trading** | [Quantitative Software Engineer (DV Commodities)](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_lwHawDtzf-_95w9FNUGui5AVTtj9vfeXSbLGb4-IfJP3uZSLeedZ7mip7oQZix_qVePvGadghI5s6U_x?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;160k–&#36;190k | Oct 15 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4744268005) |
 | **Qube Research &amp; Technologies** | [Infrastructure Linux Operations Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_L4YqThzGDsQhlUvgYIbXKst0eFrlN19R52Hwf5VYU52UdCItVOK1KgmmHG6sIj5LuGzt0ILg8mUMmEqi?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;150k–&#36;200k | Oct 15 | [Apply](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8863499002) |
 
-These are the newest 100 of 296 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 293 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

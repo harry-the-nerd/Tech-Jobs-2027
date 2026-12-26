@@ -1,6 +1,6 @@
 # Remote staff+ software engineer jobs in the US
 
-**569 open jobs** · Updated December 25, 2026 · [All lists](../README.md)
+**568 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; remote in the US.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; remote in the US.
 | **WellSky Corporation** | [Staff Software Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-remote/pick_lmTiPTJzl7vwjoMY4dG1iW85ugzvBNgfylDNjivnBxxr1hcjsjaiRb5zBKMEgXvR1Sv62BVyIvcRsQyg?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Dec 7 | [Apply](https://wellsky.wd1.myworkdayjobs.com/en-US/wellskycareers/job/Overland-Park-KS/Staff-Software-Engineer_JR5441) |
 | **The Home Depot** | [STAFF SOFTWARE ENGINEER](https://www.offerhunt.ai/job-lists/staff-software-engineer-remote/pick_zgvBcYpFQvH8lx6M7EN6v7CEDk6Ilrd3M7vGemo-3sjYw3YP45k0k0hpHKWnZr8vR5t40I4Xb90RqKmn?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;120k–&#36;190k | Dec 7 | [Apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/STAFF-SOFTWARE-ENGINEER_Req200439-1) |
 
-These are the newest 100 of 569 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 568 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
