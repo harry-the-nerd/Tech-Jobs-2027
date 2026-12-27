@@ -1,11 +1,12 @@
 # Staff+ software engineer jobs in the Bay Area
 
-**994 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
+**994 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near the San Francisco Bay Area.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Weave** | [Staff Software Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_4B5Uxp-49-NoGo_rC0EsuaA9gKPgDL5Td896ScqWwXVVA3kYWQnzX2mFh84LBUBDpwgmelNaDGch5i4R?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;220k–&#36;260k | Dec 26 | [Apply](https://job-boards.greenhouse.io/weave/jobs/4469087009) |
 | **Cisco** | [Principal Software Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_KnDqlzoXMM5z-GaT94S8dn2oCOjCZWNz7_emCxSp2NOZkJdr4EYrnVIn_8T6tkOp7NcYd7Mj3SmRqDM7?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Milpitas, CA |  | Dec 25 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/Milpitas-California-US/Principal-Software-Engineer_2033334) |
 | **Fieldguide** | [Senior or Staff Software Engineer, Agents (Financial Audit)](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_AE4HX3jhEVhoRx_EmBf5sbZgjvjOoe-g0Lf5cD2YeCYwLsdkataqYcaYia6YND7zHcfnKf1RIdsJG8MZ?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA (hybrid) | &#36;220k–&#36;300k | Dec 24 | [Apply](https://jobs.ashbyhq.com/fieldguide/6daae127-98b8-47fe-be58-baddbd373c49) |
 | **Beacon AI** | [Staff Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_bJj-WnSB5UzW-xbFyTEGuQccC_arZcgFDGu5plsspS44vqj4JU5_UAdNWqDtsA54IRwNmb2zvmosAdJE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Carlos, CA (hybrid) | &#36;215k–&#36;235k | Dec 23 | [Apply](https://jobs.ashbyhq.com/beaconai/a9186d07-52eb-4808-b67e-b11bdf5118b2) |
@@ -105,6 +106,5 @@ The title says staff, principal or distinguished; on-site or hybrid in or near t
 | **Stripe** | [Staff Software Engineer, Terminal Developer Productivity](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_ZXWgLRYXPTPzuRFnYZ_5tCrWdCFwHVL9NganYcFDavbLjX7nI6hLLfMieP6pqq90fvxFXWyh1ZLzSWav?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA |  | Dec 11 | [Apply](https://stripe.com/jobs/search?gh_jid=8474306) |
 | **Socure** | [Staff Backend Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_-DJfDWXKf7T-4mJVUOb4APQtLMlT39c7YUVVFwea-kwzk7raiCFhChK4NiDEZ805sTEmZRHWwjcNQBtZ?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA · Hub, NY +1 (hybrid) | &#36;225k–&#36;265k | Dec 11 | [Apply](https://jobs.ashbyhq.com/socure/66285a16-e1ef-43a0-8865-e25e143aea51) |
 | **Okta** | [Principal Security Software Engineer, AI](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_2_DNwgm0FW5cNoOPKyJraBBhDThRN_vIvwMAno22r8WB8OZ1PlCmOP4n_r0Ae4NkNj3L3VL-RodOn9_l?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;238k–&#36;326k | Dec 11 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8469071) |
-| **Handshake** | [Staff Software Engineer, Pay, Trust and Safety](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_T-1_3xNYCkKomWJUO_2S2f3SM94V8IZ7sdTUr4wKDiDRdbKnZYNIhpx-yn6T42GaRLXst1nBbOa1DfCm?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA · New York, NY | &#36;254k–&#36;318k | Dec 11 | [Apply](https://jobs.ashbyhq.com/handshake/cc0876a4-3f7e-4b3e-ba31-08f1ceb39deb) |
 
 These are the newest 100 of 994 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

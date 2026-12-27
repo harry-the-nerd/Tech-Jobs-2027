@@ -1,6 +1,6 @@
 # Staff+ software engineer jobs in Seattle
 
-**282 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
+**282 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near Seattle.
 

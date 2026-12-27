@@ -1,6 +1,6 @@
 # Entry-level software engineer jobs in the Bay Area
 
-**130 open jobs** · Updated December 26, 2026 · [All lists](../README.md)
+**130 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near the San Francisco Bay Area.
 
