@@ -1,6 +1,6 @@
 # Remote staff+ software engineer jobs in the US
 
-**567 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**566 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; remote in the US.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; remote in the US.
 | **The Home Depot** | [STAFF SOFTWARE ENGINEER](https://www.offerhunt.ai/job-lists/staff-software-engineer-remote/pick_zgvBcYpFQvH8lx6M7EN6v7CEDk6Ilrd3M7vGemo-3sjYw3YP45k0k0hpHKWnZr8vR5t40I4Xb90RqKmn?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;120k–&#36;190k | Dec 7 | [Apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/STAFF-SOFTWARE-ENGINEER_Req200439-1) |
 | **WEX** | [Principal Software Engineer, Payments](https://www.offerhunt.ai/job-lists/staff-software-engineer-remote/pick_HmbShqWLKg9a_whHgyeee2M89HBGkaRavGeciNaNGJexncVdA3GHDF9kmm_MrwRfcFiu8gfjOWjRU0nE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;201k–&#36;250k | Dec 7 | [Apply](https://wexinc.wd5.myworkdayjobs.com/en-US/wexinc/job/US---Remote/Principal-Software-Engineer--Payments_R23409) |
 
-These are the newest 100 of 567 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 566 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

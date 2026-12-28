@@ -1,6 +1,6 @@
 # Entry-level software engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**93 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**93 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 

@@ -1,6 +1,6 @@
 # Staff+ software engineer jobs in the Bay Area
 
-**994 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**993 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near the San Francisco Bay Area.
 
@@ -107,4 +107,4 @@ The title says staff, principal or distinguished; on-site or hybrid in or near t
 | **Socure** | [Staff Backend Engineer](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_-DJfDWXKf7T-4mJVUOb4APQtLMlT39c7YUVVFwea-kwzk7raiCFhChK4NiDEZ805sTEmZRHWwjcNQBtZ?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA · Hub, NY +1 (hybrid) | &#36;225k–&#36;265k | Dec 11 | [Apply](https://jobs.ashbyhq.com/socure/66285a16-e1ef-43a0-8865-e25e143aea51) |
 | **Okta** | [Principal Security Software Engineer, AI](https://www.offerhunt.ai/job-lists/staff-software-engineer-bay-area/pick_2_DNwgm0FW5cNoOPKyJraBBhDThRN_vIvwMAno22r8WB8OZ1PlCmOP4n_r0Ae4NkNj3L3VL-RodOn9_l?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | San Francisco, CA | &#36;238k–&#36;326k | Dec 11 | [Apply](https://www.okta.com/company/careers/job-listing/?gh_jid=8469071) |
 
-These are the newest 100 of 994 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 993 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

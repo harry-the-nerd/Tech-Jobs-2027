@@ -1,6 +1,6 @@
 # Senior machine learning engineer jobs in the Bay Area
 
-**264 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**265 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 
@@ -107,4 +107,4 @@ The title says senior; on-site or hybrid in or near the San Francisco Bay Area.
 | **Rhoda AI** | [Senior Inference Optimization ML Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick_XsavjZAPTkzmQlKWDVv7c4U_e997CiH1g7ta0nqtCR2GZGcZwLgKeVFgt1ptd7JTljqauhw2lUJH5MLO?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Sunnyvale, CA |  | Nov 1 | [Apply](https://jobs.ashbyhq.com/rhoda-ai/d8be2d9b-bd2c-413d-92e8-75cf8112630f) |
 | **Moloco** | [Senior Applied Scientist, Product](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-bay-area/pick__RZzH3XM0xVu09rqEgJ3UL6eilBMFZkBpTZkvpdtqAOe7FctUEBrqDevdtuSwHDDsQtglc0lvxz0kkNK?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Menlo Park, CA · Seattle, WA | &#36;160k–&#36;235k | Oct 30 | [Apply](https://job-boards.greenhouse.io/moloco/jobs/8080231003) |
 
-These are the newest 100 of 264 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 265 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

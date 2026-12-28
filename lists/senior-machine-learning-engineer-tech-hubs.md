@@ -1,6 +1,6 @@
 # Senior machine learning engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**150 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**150 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says senior; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 

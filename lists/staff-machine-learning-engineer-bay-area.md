@@ -1,6 +1,6 @@
 # Staff+ machine learning engineer jobs in the Bay Area
 
-**280 open jobs** · Updated December 27, 2026 · [All lists](../README.md)
+**280 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; on-site or hybrid in or near the San Francisco Bay Area.
 
