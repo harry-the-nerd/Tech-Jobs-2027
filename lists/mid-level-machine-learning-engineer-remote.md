@@ -1,11 +1,13 @@
 # Remote mid-level machine learning engineer jobs in the US
 
-**70 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
+**72 open jobs** · Updated December 29, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; remote in the US.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Motive** | [GTM AI Engineer](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_i3armcLAdJsLta-kp7MC98htBjxv-egFox6mbOxvhYQSFDe62EthQ3Lj-Yz24EPeZ3E0AqxUDn-6jQkw?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;112k–&#36;161k | Dec 28 | [Apply](https://job-boards.greenhouse.io/gomotive/jobs/8992802002) |
+| **Bridgeway Benefit Technologies** | [AI Engineer](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_wuMgRz7YiPhE4a_cbdBcy6zaGxeJJsv_3uqmOsFgubt1KF7-lVbGtspQFgk0O88bFo5wT09MNpX02tzF?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Dec 28 | [Apply](https://www.bridgewaybentech.com/job-posting?gh_jid=8995162002) |
 | **The Home Depot** | [Machine Learning Engineer II (Remote)](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_SmgbsgftaNEJ-lo53rFqa200F8WCNBjwBqkZZtuSPFw1C3A-gszs6uoYl8Af9EnHlOBOzCtIKWv6YOmi?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Dec 25 | [Apply](https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Machine-Learning-Engineer-II--Remote-_Req201409) |
 | **Innovative Solutions** | [Cloud Engineer- Machine Learning](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_BdmPbJyhGdb7BiQGL8P_NOSjrAsa5RudyWgx2wFrpo42ndpz9F9B6pbDNH4xkzsqRDJI_nKUFxQw1dKN?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;140k–&#36;150k | Dec 22 | [Apply](https://jobs.lever.co/innovativesol-2/c09f9483-be39-4a99-92b3-7a1d44256e8c) |
 | **Neural Earth** | [AI/ML Engineer II](https://www.offerhunt.ai/job-lists/mid-level-machine-learning-engineer-remote/pick_0lO2rarxD9gqgtHSfaTMhthOU72s5gbpNIDhooxKJQgm1vKuZ5s0ZwARP23ecihVDvbLGm1rdE5D0b6Q?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;145k–&#36;160k | Dec 19 | [Apply](https://jobs.ashbyhq.com/neural-earth/61cdc853-2b8f-4d15-83fe-6f6cdc3c9256) |

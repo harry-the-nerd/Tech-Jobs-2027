@@ -1,12 +1,12 @@
 # Mid-level software engineer jobs in New York City
 
-**297 open jobs** · Updated December 28, 2026 · [All lists](../README.md)
+**297 open jobs** · Updated December 29, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; on-site or hybrid in or near New York City.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
-| **The New York Times** | [iOS Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_slY_Jp0OOafpGHaKKaJ3hUmLTBIm-wBglELIoloLMolGYbIcdetSjDdOWsRTd0nVqc-AU6yqnlcdtLZE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;110k–&#36;130k | Dec 27 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) |
+| **The New York Times** | [iOS Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_slY_Jp0OOafpGHaKKaJ3hUmLTBIm-wBglELIoloLMolGYbIcdetSjDdOWsRTd0nVqc-AU6yqnlcdtLZE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY |  | Dec 27 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) |
 | **Millennium** | [Equities Data Platform Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_fZLcm-3yTbtRnkHUp65c5ZOYmwkqEIsMbK4KekZdeTt0LdfXPBwsiziwMJafdSsym4MkdpVof8rPnogo?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;175k–&#36;250k | Dec 25 | [Apply](https://mlp.eightfold.ai/careers/job/755960099483) |
 | **Brigit** | [Software Engineer - Fullstack](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_w3akVkpDWL1DNTJQVKb-6kvvV2Qr0gqZ28CzTxPmIQerC46S58UeQyCfdBOkMa_LtC3hu3AGcboAGFC_?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;155k–&#36;170k | Dec 23 | [Apply](https://jobs.ashbyhq.com/brigit/b6fd9d9c-7f4b-4a37-8589-0ba08983a9e1) |
 | **Pinecone** | [Site Reliability Engineer II](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_DmZFuz7D5rsTovfS4_6f2alsN420FBZQ4UkwYqaOTNKGg9RGQ7U5klV53QVWMqvhCyi2IPbwoXeNR4cW?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;165k–&#36;190k | Dec 23 | [Apply](https://jobs.ashbyhq.com/pinecone/0996893f-3913-42d9-9554-a12dcb4ec992) |
