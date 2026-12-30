@@ -1,11 +1,12 @@
 # Entry-level software engineer jobs in New York City
 
-**55 open jobs** · Updated December 29, 2026 · [All lists](../README.md)
+**56 open jobs** · Updated December 30, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; on-site or hybrid in or near New York City.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **PayPal** | [Software Engineer, iOS](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_lGd1Y9XtFpRHoWXGeeOZZ6yBPhsdQbDpbfzQUorcLwlo2Hwv6LgNJwa4F5Bv_P6W7NL2Gl0Wk_1J-8aa?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Jose, CA | &#36;117k–&#36;173k | Dec 29 | [Apply](https://paypal.eightfold.ai/careers/job/274923558958) |
 | **AXON** | [Full Stack Software Engineer I, Partner Portal &amp; Admin](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_SvBqdDQEJEaszoidMsqcbSeUnM4OEXt63DxIDwFeg8vCavtMH7D3SzUK0EgGCs5BYOIDyiAeDQfvD06Q?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;106k–&#36;140k | Dec 24 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242783003) |
 | **AXON** | [Full Stack Software Engineer I, Marketplace](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_OemapqqUc6hWA0rrX13GXIemf6Eyix-HiiCO1Ou5D2qzZXgTobFP3ucSAqyzPOmZHcivi7_nIbycv1MC?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;106k–&#36;140k | Dec 23 | [Apply](https://job-boards.greenhouse.io/axon/jobs/8242781003) |
 | **January** | [Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-new-york/pick_TP41N_LLq8ADCNsP2QO98anwJLHCmKYCaKQyihZzDYYqcb3R92y8XMmqW4Rs1ATcqseYnYqhUhlbbJE5?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;151k–&#36;170k | Dec 22 | [Apply](https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f) |
