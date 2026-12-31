@@ -1,6 +1,6 @@
 # Mid-level machine learning engineer jobs in Seattle, Los Angeles, Boston and Austin
 
-**63 open jobs** · Updated December 30, 2026 · [All lists](../README.md)
+**63 open jobs** · Updated December 31, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; on-site or hybrid in or near Seattle, Los Angeles, Boston and Austin.
 

@@ -1,11 +1,12 @@
 # Mid-level software engineer jobs in New York City
 
-**297 open jobs** · Updated December 30, 2026 · [All lists](../README.md)
+**298 open jobs** · Updated December 31, 2026 · [All lists](../README.md)
 
 The title says mid-level, intermediate or Engineer II, or it names no level and the posting's minimum is two to four years of experience; on-site or hybrid in or near New York City.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **Kaizen** | [Software Engineer, Applied AI](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_65dahbFztIwT5F5WkwIrAorOwbAFUP3QNAPfMvG8RE7x0lpbInsGnpBQBwvMjU2A-luSqqUTeHqhlwb6?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY (hybrid) | &#36;160k–&#36;230k | Dec 30 | [Apply](https://jobs.ashbyhq.com/kaizenlabs/fea8a38f-0f22-47d6-bbf9-a72ef6bb215c) |
 | **Robinhood** | [Backend Software Engineer, Credit Cards &amp; Banking](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_T2V3ib0JmlEIvANUoaMOfYgus2CZ19fTXjvGnEQz81yk9NL4_rl4RZqYvwKecV60azrH0A5KY30npJaq?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · Bellevue, WA +1 | &#36;130k–&#36;195k | Dec 30 | [Apply](https://boards.greenhouse.io/robinhood/jobs/8486080?t=gh_src=&gh_jid=8486080) |
 | **The New York Times** | [iOS Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_slY_Jp0OOafpGHaKKaJ3hUmLTBIm-wBglELIoloLMolGYbIcdetSjDdOWsRTd0nVqc-AU6yqnlcdtLZE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY |  | Dec 27 | [Apply](https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005) |
 | **Millennium** | [Equities Data Platform Engineer](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_fZLcm-3yTbtRnkHUp65c5ZOYmwkqEIsMbK4KekZdeTt0LdfXPBwsiziwMJafdSsym4MkdpVof8rPnogo?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;175k–&#36;250k | Dec 25 | [Apply](https://mlp.eightfold.ai/careers/job/755960099483) |
@@ -105,6 +106,5 @@ The title says mid-level, intermediate or Engineer II, or it names no level and 
 | **Perplexity** | [Member of Technical Staff (Software Engineer, Enterprise Trust &amp; Governance)](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_yp-je3kMgMubMmCn5u1ahxFbPXj_bzyi9S7toPmHwsCVEjsnBfu0dB2KMc7y0pzIEVn5nxHvRuX6lcss?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA +2 | &#36;220k–&#36;405k | Oct 16 | [Apply](https://jobs.ashbyhq.com/Perplexity/63785f62-07ac-4dc5-8f68-57779dddb1f3) |
 | **Perplexity** | [Member of Technical Staff (Android Engineer, Computer Growth)](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_juwmZl8g0FzmAmmrBqvBQbyEbsdXkO6jf6iV0GxuXvkKmpRrQlA1j-cmFbAY2YGKgxSOEX3hOyWmamQA?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA (hybrid) | &#36;220k–&#36;405k | Oct 16 | [Apply](https://jobs.ashbyhq.com/Perplexity/375f9fc9-392e-4d0b-9a10-4b2013e05ad4) |
 | **Perplexity** | [Member of Technical Staff (iOS Engineer, Computer Growth)](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_qqWQP2izjwckScxUeO5_7mDNc9JrXba87gC8JWnIZLtr0oLAvXO90ZcnwD-3EN2Z7LB7dALSTNovXpWx?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY · San Francisco, CA | &#36;220k–&#36;405k | Oct 16 | [Apply](https://jobs.ashbyhq.com/Perplexity/fcb4cc78-d4bd-4489-8756-7d39e755ac76) |
-| **DV Trading** | [Quantitative Software Engineer (DV Commodities)](https://www.offerhunt.ai/job-lists/mid-level-software-engineer-new-york/pick_lwHawDtzf-_95w9FNUGui5AVTtj9vfeXSbLGb4-IfJP3uZSLeedZ7mip7oQZix_qVePvGadghI5s6U_x?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | New York, NY | &#36;160k–&#36;190k | Oct 15 | [Apply](https://job-boards.greenhouse.io/dvtrading/jobs/4744268005) |
 
-These are the newest 100 of 297 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 298 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

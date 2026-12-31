@@ -1,11 +1,12 @@
 # Remote entry-level software engineer jobs in the US
 
-**43 open jobs** · Updated December 30, 2026 · [All lists](../README.md)
+**44 open jobs** · Updated December 31, 2026 · [All lists](../README.md)
 
 The title says new grad, junior, associate or Engineer I, or the posting's minimum is one year of experience or less; remote in the US.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **The Jackson Laboratory** | [Associate Scientific Software Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-remote/pick_wXqkmPaaAtV7xkiDoWpkg6J0EE0faxkxxP7UAjiwHF63GwSU1sY79__nQC-IpG0yYtuH-rkwG6gX4M1j?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;75k–&#36;125k | Dec 30 | [Apply](https://thejacksonlaboratory.wd503.myworkdayjobs.com/en-US/external_jax/job/Bar-Harbor-Maine/Associate-Scientific-Software-Engineer_JR006495) |
 | **PTC** | [Associate Cloud Operations and Quality Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-remote/pick_NKaNlu-XupyQN0bKpQR_hU1Kg48EEbiJ7nX5G3wgv8afmn2AjW8T5piofTwriCIqxRFLP7N1SpWsFLaE?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Dec 24 | [Apply](https://ptc.wd1.myworkdayjobs.com/en-US/ptc/job/Remote-USA/Associate-Quality-Assurance-Engineer_JR113380) |
 | **Talkiatry** | [Software Engineer DOLCE](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-remote/pick_644-0_sm1fGh2le6p7qMq4d9bPlI7434NuZin__avkZchhSx2dk-11rSQ3KDNUP5xfgo_A-FUeGvMONS?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;130k–&#36;145k | Dec 23 | [Apply](https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015) |
 | **PayIt** | [Associate Cloud Engineer](https://www.offerhunt.ai/job-lists/entry-level-software-engineer-remote/pick_ob4CXeFfGI21GQ4fzlVhaM-0eVoOydKJk53ZW-OkEOHbmDqlVQloYnG2p_JWE1qvboYDS7KADEAdf4ZX?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;60k–&#36;80k | Dec 17 | [Apply](https://payitgov.com/careers-list?gh_jid=8238209003) |
