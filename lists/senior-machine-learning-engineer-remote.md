@@ -1,11 +1,12 @@
 # Remote senior machine learning engineer jobs in the US
 
-**209 open jobs** · Updated December 31, 2026 · [All lists](../README.md)
+**210 open jobs** · Updated January 1, 2027 · [All lists](../README.md)
 
 The title says senior; remote in the US.
 
 | Company | Role | Location | Pay | Posted | Apply |
 | --- | --- | --- | --- | --- | --- |
+| **CVS Health** | [Senior AI/ML Software Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_2SuZfeFnno-5EvgBtRu7cip0OuTcpSzLGK8HG6VhEjPrqymyMobC2rNvKp7fTK_ZfdbueMaaTX3Bqj-S?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Jan 1 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/cvs_health_careers/job/GA---Work-from-home/Senior-AI-ML-Software-Engineer_R1142950) |
 | **Workiva** | [Senior AI Engineer — Regulatory Intelligence](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_-EC3LL1McJyvhgN3bJ1iDbnCbVhv-lhU7h9S4tMJgsC3R4HyIS7DyHRBmsp0sbhOhl07u50NXYcQoj5i?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US &amp; Canada | &#36;129k–&#36;210k | Dec 30 | [Apply](https://workiva.wd503.myworkdayjobs.com/en-US/careers/job/USA---Remote/Senior-AI-Engineer---Regulatory-Intelligence_R13016) |
 | **Kin Insurance** | [Senior Software Engineer, AI Engineering](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_OUXdV1n_-cUEzaeT0ztCN_1mveJHlaMbR2SRVKviFNATyJ3KdFn1GS839jJqzv1Q3uLztDc7tOn5UDs-?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;122k–&#36;153k | Dec 29 | [Apply](https://jobs.ashbyhq.com/kin/970a5325-5757-4bf8-ae1f-d615a82e679f) |
 | **Prominence Advisors** | [Senior AI Cloud Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_qZ2x2PiyT0BwvHvUPwK6wMynPIk2c6nOzsOLRngDatxJsMfmVW1tbixaJRx50GII0kT9es-nSJep-ej2?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Dec 23 | [Apply](https://apply.workable.com/j/245751F91A) |
@@ -105,6 +106,5 @@ The title says senior; remote in the US.
 | **fal** | [Senior Software Engineer, Machine Learning Infrastructure &amp; Automation](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_G-KwWL0XfcB4vrvPt4zCRoKa_kt1tUfChfE9xZkrvvqT8pqItEFgb3wVUKeTLCy4DdPMknZDKhkmb-qd?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Oct 30 | [Apply](https://jobs.ashbyhq.com/fal-ai/70031914-e873-451d-8d17-712bada15563) |
 | **NVIDIA** | [Senior ML Localization Engineer - Autonomous Vehicles](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_9sSxk6F_S4SIQIERKA2t4zEoIGkHFvxQNHpHKrNDcYbIPdiCodVXQ3rWwP7oSNmvolNP8pDxdi2fkZpY?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Oct 30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Localization-Engineer---Autonomous-Vehicles_JR2014589) |
 | **NVIDIA** | [Senior Math Libraries Engineer - LLM Integration and Developer Experience](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_LXOvJHl5dlDxJGSOKO6xcm8wi27B6uvqupE5or1ED_aQKRdufSQlxUkVA3ANk_Zh32fT1Sr_BYQWOOG7?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US |  | Oct 30 | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Senior-Math-Libraries-Engineer---LLM-Integration-and-Developer-Experience_JR2019752-1) |
-| **RELX** | [Senior ML Ops Engineer](https://www.offerhunt.ai/job-lists/senior-machine-learning-engineer-remote/pick_n_tGmQofJ8fTzR0IAoC2XXwGXBkNZPsN7LETccRh0jPNGGdTELWNzjzkmJLN8Xhz7wc48VJP4f1vGNkC?utm_source=github&utm_medium=readme&utm_campaign=job-lists) | Remote, US | &#36;95k–&#36;159k | Oct 30 | [Apply](https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Philadelphia-PA/Senior-ML-Ops-Engineer_R106560-2) |
 
-These are the newest 100 of 209 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.
+These are the newest 100 of 210 open jobs. [See the ones that fit your resume on OfferHunt](https://www.offerhunt.ai/recommended?utm_source=github&utm_medium=readme&utm_campaign=job-lists), free.

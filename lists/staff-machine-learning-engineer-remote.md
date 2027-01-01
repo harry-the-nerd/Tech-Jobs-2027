@@ -1,6 +1,6 @@
 # Remote staff+ machine learning engineer jobs in the US
 
-**143 open jobs** · Updated December 31, 2026 · [All lists](../README.md)
+**143 open jobs** · Updated January 1, 2027 · [All lists](../README.md)
 
 The title says staff, principal or distinguished; remote in the US.
 
